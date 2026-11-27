@@ -4,7 +4,7 @@ import threading
 from flask import Flask
 
 TOKEN = "9149718893:AAGjeH8hSeBrmDs4CD3vhuFgaOj6lArg9bE"
-CHAT_ID = "6714803856"
+CHAT_ID = "@pumpradar_test123"
 URL = f"https://api.telegram.org/bot{TOKEN}"
 
 app = Flask(__name__)
